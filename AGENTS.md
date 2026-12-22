@@ -13,6 +13,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - Este repositorio es solo la web y es **público**: acá no van costos, márgenes, presupuestos, datos de clientas ni notas del negocio.
 - El plan, las decisiones y la campaña de publicidad están en el repositorio privado `AgustinYllanesColo/Emprendimiento-s`.
   Antes de tocar precios, combos o textos de venta, sumalo a la sesión y leé `CLAUDE.md`, `ESTADO.md` y `web/README.md` de ahí.
-- Producción sale de la rama `claude/video-upload-skills-wtuqo8`, no de la rama por defecto. Los cambios van por pull request a esa rama.
+- El código de producción está en `claude/video-upload-skills-wtuqo8`, no en la rama por defecto. Los cambios van por pull request a esa rama
+  y, después de mergear, hay que promover el deploy en Vercel: no se publica solo.
 - El maquillaje y los combos que se ven en la web salen de la base (`bfnails.settings`, clave `makeup`), no de
   `lib/data/makeup.ts`: ese archivo es el valor inicial.

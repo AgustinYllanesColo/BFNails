@@ -22,12 +22,12 @@ Sin `DATABASE_URL` el catálogo sale del seed (`lib/data/catalog.ts`) y los pedi
 ## Vercel: cómo sale un cambio a `bf-nails.vercel.app`
 
 Cada push a una rama genera un **Preview** con su propia URL (la ves en Vercel → bf-nails → Deployments, o en GitHub en el
-commit). **Producción sale de la rama `claude/video-upload-skills-wtuqo8`**: los últimos deploys de producción (3/11/2026)
-salieron de ahí. La rama por defecto de GitHub (`claude/cool-maxwell-9loqwv`) está atrasada: no la uses como base.
+commit). El código de producción está en la rama `claude/video-upload-skills-wtuqo8`. La rama por defecto de GitHub
+(`claude/cool-maxwell-9loqwv`) está atrasada: no la uses como base.
 
-- **Cambio nuevo**: rama desde `claude/video-upload-skills-wtuqo8` y pull request hacia esa misma rama. Al mergear, se publica.
-- **Volver atrás o publicar un deploy ya hecho**: Vercel → bf-nails → Deployments → el deploy que querés → menú `⋯` →
-  **Promote to Production**.
+- **Cambio nuevo**: rama desde `claude/video-upload-skills-wtuqo8` y pull request hacia esa misma rama.
+- **Publicar**: mergear no publica solo, el deploy sale como Preview. Vercel → bf-nails → Deployments → el deploy del merge
+  → menú `⋯` → **Promote to Production**. Con el mismo menú se vuelve a un deploy anterior.
 
 Las variables de entorno se cargan en Settings → **Environment Variables** (marcar Production y Preview) y después
 hay que redeployar: Deployments → último → `⋯` → Redeploy. Sin `DATABASE_URL` el sitio funciona, pero los pedidos por
